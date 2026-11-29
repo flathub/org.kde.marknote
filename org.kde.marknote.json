@@ -18,14 +18,35 @@
     ],
     "modules": [
         {
+            "name": "md4qt",
+            "buildsystem": "cmake-ninja",
+            "builddir": true,
+            "config-opts": [
+                "-DBUILD_MD4QT_TESTS=OFF"
+            ],
+            "sources": [
+                {
+                    "type": "archive",
+                    "url": "https://download.kde.org/stable/md4qt/5.4.4/md4qt-5.4.4.tar.xz",
+                    "sha256": "a105abe8bdb24dcf7418670a62ae0a9f45107fa1ec315f01b32a7cd32b9de787",
+                    "x-checker-data": {
+                        "type": "anitya",
+                        "project-id": 393572,
+                        "stable-only": true,
+                        "url-template": "https://download.kde.org/stable/md4qt/$version/md4qt-$version.tar.xz"
+                    }
+                }
+            ]
+        },
+        {
             "name": "marknote",
             "buildsystem": "cmake-ninja",
             "builddir": true,
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/marknote/marknote-1.6.0.tar.xz",
-                    "sha256": "d3bb39614e22fd1a8ddd74bcfb4c384cbffe25685ec01116f694e470816284a9",
+                    "url": "https://download.kde.org/stable/marknote/marknote-1.7.0.tar.xz",
+                    "sha256": "0d2f1798bc07005cc80e43a6f1b707d29582bed951e26fc59eaa3e54516dfa7b",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 371890,
